@@ -40,3 +40,10 @@ footer{border-top:1px solid var(--line);padding:20px 0 30px;display:flex;justify
 :focus-visible{outline:2px solid #826900;outline-offset:4px}
 @media(max-width:600px){main{padding:0 22px}header{align-items:flex-start;flex-wrap:wrap;padding:20px 0}nav{gap:16px}.hero{grid-template-columns:1fr;gap:5px;padding:35px 0}.mascot{grid-row:1;width:150px;justify-self:start}.bench{gap:10px}.bench>div{padding-left:8px}.bench span{font-size:12px}.code{padding:12px 10px}.section{padding:28px 0}footer{gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Mete */
+.mete{display:flex;align-items:center;gap:20px;padding-top:24px;padding-bottom:24px}
+.mete img{width:128px;height:128px;object-fit:contain;flex-shrink:0}
+.mete blockquote{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.1;font-weight:750;letter-spacing:-.04em}
+.mete-quote .detail{margin-top:8px}
+@media(max-width:600px){.mete{gap:12px}.mete img{width:95px;height:95px}}
