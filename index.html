@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sparks is a lightweight, open-source systems programming language. Small as C, easy as Python, low level as Zig.">
+  <title>Sparks — A lightweight programming language</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./">sparks<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#download">Download</a><a href="#icons">.sp icons</a><a href="https://github.com/goredudz-byte/SPARK-CODING-LANGUAGE-">Source ↗</a></nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Sparks<span>.</span></h1>
+        <p class="motto">Small as C.<br>Easy as Python.<br>Low level as Zig.</p>
+        <p class="intro">A lightweight programming language made for writing simple, compact programs without giving up low-level control.</p>
+        <a class="button" href="downloads/SGCC-0.14.0.zip" download>Download SGCC 0.14.0 ↓</a>
+        <p class="detail">Source package · 84 KiB · GPLv3</p>
+      </div>
+      <img class="mascot" src="assets/sparks.png" alt="Sparks' yellow, hand-drawn spark mascot" width="512" height="512">
+    </section>
+    <section class="section" aria-labelledby="why">
+      <h2 id="why">Small by design.</h2>
+      <p>Sparks aims to keep syntax readable, binaries compact, and systems programming accessible. It is built around native compilation rather than a large virtual machine.</p>
+      <div class="bench">
+        <div><strong>497 B</strong><span>Hello program</span></div>
+        <div><strong>968 B</strong><span>Demo program</span></div>
+        <div><strong>1,445 B</strong><span>Stress example</span></div>
+      </div>
+      <p class="detail">Example compiled sizes from the included SGCC 0.14.0 benchmark results on x86-64 with GCC 14.2.0. Sizes vary by program and build configuration.</p>
+    </section>
+    <section class="section" id="download">
+      <h2>Get SGCC.</h2>
+      <p>SGCC is the compiler toolchain for Sparks. Download the source, then build it on your machine. A native C toolchain, Bash, GNU Make, and modern libgccjit with headers are required; the default graphical build also needs X11 development libraries.</p>
+      <a class="file-link" href="downloads/SGCC-0.14.0.zip" download>SGCC-0.14.0.zip <span>↓</span></a>
+      <p>After downloading, open a terminal in the download folder:</p>
+      <div class="code"><pre><code>unzip SGCC-0.14.0.zip
+cd SGCC14
+bash build.sh -j4
+./sgcc run hello.sp</code></pre><button type="button" aria-label="Copy build commands">Copy</button></div>
+      <details><summary>On NixOS</summary><div class="code"><pre><code>nix-shell --run 'bash build.sh -j4 &amp;&amp; ./sgcc run hello.sp'</code></pre><button type="button" aria-label="Copy NixOS command">Copy</button></div><p class="detail">Run inside the extracted SGCC14 directory.</p></details>
+      <p class="detail">Read the included README for host profiles, dependencies and platform limitations. macOS and BSD profiles still need native testing.</p>
+    </section>
+    <section class="section" id="icons">
+      <div class="icon-heading"><img src="assets/favicon.png" alt="" width="32" height="32"><h2>Give .sp files an icon.</h2></div>
+      <p>Install the Sparks file type and icon on Linux so .sp source files display the Sparks mascot in compatible file managers. No root access needed.</p>
+      <a class="file-link" href="downloads/SparksIcons.zip" download>SparksIcons.zip <span>↓</span></a>
+      <p>Run these commands in the download folder:</p>
+      <div class="code"><pre><code>unzip SparksIcons.zip
+bash SparksIcons/install.sh</code></pre><button type="button" aria-label="Copy icon installation commands">Copy</button></div>
+      <p class="detail">Requires shared-mime-info (update-mime-database). Restart your file manager if the new icon does not appear. Existing files keep their names and contents.</p>
+      <details><summary>Remove the icon</summary><div class="code"><pre><code>bash SparksIcons/install.sh --remove</code></pre><button type="button" aria-label="Copy icon removal command">Copy</button></div></details>
+    </section>
+    <footer><span>Sparks · Free and open source.</span><a href="https://github.com/goredudz-byte/SPARK-CODING-LANGUAGE-">GitHub ↗</a></footer>
+  </main>
+  <script src="copy.js" defer></script>
+</body>
+</html>
